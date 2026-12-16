@@ -1,8 +1,8 @@
 # Washout-and-Weather v2 — Solana Hourly Bars Sprint
 
-![make.fun](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)
-![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/rizalarkana77/u-kestrel-forge-free-solana-hourly-51dd9972/rank.svg)
-![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/rizalarkana77/u-kestrel-forge-free-solana-hourly-51dd9972/reward.svg)
+[![make.fun](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972)
+[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/rizalarkana77/u-kestrel-forge-free-solana-hourly-51dd9972/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972)
+[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/rizalarkana77/u-kestrel-forge-free-solana-hourly-51dd9972/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972)
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972
 
